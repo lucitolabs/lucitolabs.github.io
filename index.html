@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Lucito Labs</title>
-  <meta name="description" content="Lucito Labs is an independent studio making small mobile games. Tempo Dash is out now on Google Play.">
+  <meta name="description" content="Lucito Labs is an independent studio making small mobile games. Crateport and Tempo Dash are out now on Google Play.">
   <meta name="theme-color" content="#0a0d1a">
   <link rel="canonical" href="https://lucitolabs.com/">
   <link rel="icon" href="favicon.ico" sizes="any">
@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://lucitolabs.com/">
   <meta property="og:title" content="Lucito Labs">
-  <meta property="og:description" content="Small games with a beat. Tempo Dash is out now on Google Play.">
+  <meta property="og:description" content="Small games. One more go. Crateport and Tempo Dash are out now on Google Play.">
   <meta property="og:image" content="https://lucitolabs.com/assets/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -48,35 +48,47 @@
   <main>
     <section>
       <p class="mono muted" data-rise style="--i:1">Independent mobile game studio</p>
-      <h1 data-rise style="--i:2">Small games<br><em>with a beat</em><span class="beat" aria-hidden="true"></span></h1>
-      <p class="lede" data-rise style="--i:3">We make short, sharp games for your phone. The first one is out now.</p>
+      <h1 data-rise style="--i:2">Small games.<br><em>One more go</em><span class="beat" aria-hidden="true"></span></h1>
+      <p class="lede" data-rise style="--i:3">Short puzzles and rhythm runs for your phone. Two games are out now.</p>
 
-      <article class="game" data-rise style="--i:4">
-        <img src="assets/media/tempo-dash-icon.png" alt="" width="72" height="72">
-        <h2>Tempo Dash</h2>
-        <p>The track and the music speed up together. Every boss is a song.</p>
-        <div class="actions">
-          <a class="store" href="https://play.google.com/store/apps/details?id=com.lucito.tempodash"><img src="assets/google-play-badge.png" alt="Get it on Google Play" width="188" height="56"></a>
-          <button class="btn" type="button" data-trailer><span class="disc"><svg class="icon"><use href="#i-play"/></svg></span>Watch trailer</button>
-          <span class="soon"><svg class="icon"><use href="#i-phone"/></svg>App Store: coming soon</span>
-        </div>
-      </article>
+      <div class="games">
+        <article class="game crateport" data-rise style="--i:4">
+          <img src="assets/media/crateport-icon.png" alt="" width="72" height="72">
+          <h2>Crateport <span class="tag mono">New</span></h2>
+          <p>Tap the arrow crates, load every ship and keep the dock clear.</p>
+          <div class="actions">
+            <a class="store" href="https://play.google.com/store/apps/details?id=com.lucito.crateport"><img src="assets/google-play-badge.png" alt="Get Crateport on Google Play" width="188" height="56"></a>
+            <button class="btn" type="button" data-trailer="crateport"><span class="disc"><svg class="icon"><use href="#i-play"/></svg></span>Watch trailer</button>
+            <span class="soon"><svg class="icon"><use href="#i-phone"/></svg>App Store: soon</span>
+          </div>
+        </article>
+
+        <article class="game tempo is-compact" data-rise style="--i:5">
+          <img src="assets/media/tempo-dash-icon.png" alt="" width="56" height="56">
+          <h2>Tempo Dash</h2>
+          <p>The track and the music speed up together. Every boss is a song.</p>
+          <div class="actions">
+            <a class="store" href="https://play.google.com/store/apps/details?id=com.lucito.tempodash"><img src="assets/google-play-badge.png" alt="Get Tempo Dash on Google Play" width="161" height="48"></a>
+            <button class="btn" type="button" data-trailer="tempo-dash" aria-label="Watch the Tempo Dash trailer"><span class="disc"><svg class="icon"><use href="#i-play"/></svg></span>Trailer</button>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <figure data-rise style="--i:3">
-      <div class="phone"><video src="assets/media/reel.mp4" poster="assets/media/reel-poster.jpg" autoplay muted loop playsinline aria-label="Tempo Dash gameplay: orbit, run and hop"></video></div>
-      <ul class="modes mono" aria-hidden="true"><li class="on">Orbit</li><li>Run</li><li>Hop</li></ul>
-      <button class="play-fab" type="button" data-trailer aria-label="Watch the Tempo Dash trailer"><svg class="icon"><use href="#i-play"/></svg></button>
+    <figure class="crateport" data-rise style="--i:3">
+      <div class="phone"><video src="assets/media/crateport-reel.mp4" poster="assets/media/crateport-reel-poster.jpg" autoplay muted loop playsinline aria-label="Crateport gameplay: slide, turn, cut and unchain"></video></div>
+      <ul class="modes mono" aria-hidden="true"><li class="on" data-at="0">Slide</li><li data-at="8">Turn</li><li data-at="10.47">Cut</li><li data-at="13.2">Unchain</li></ul>
+      <button class="play-fab" type="button" data-trailer="crateport" aria-label="Watch the Crateport trailer"><svg class="icon"><use href="#i-play"/></svg></button>
     </figure>
   </main>
 
-  <footer data-rise style="--i:5">
+  <footer data-rise style="--i:6">
     <a class="mail link-u" href="mailto:hello@lucitolabs.com"><svg class="icon"><use href="#i-mail"/></svg>hello@lucitolabs.com</a>
-    <div class="legal"><a class="link-u" href="tempo-dash/privacy.html">Privacy</a><span>&copy; 2026 Lucito Labs</span></div>
+    <div class="legal"><a class="link-u" href="crateport/privacy.html">Crateport privacy</a><a class="link-u" href="tempo-dash/privacy.html">Tempo Dash privacy</a><span>&copy; 2026 Lucito Labs</span></div>
   </footer>
 
-  <dialog class="trailer" aria-label="Tempo Dash trailer">
-    <p class="caption mono muted">Tempo Dash &middot; Official trailer</p>
+  <dialog class="trailer" aria-label="Trailer">
+    <p class="caption mono muted"></p>
     <button class="close" type="button" aria-label="Close trailer"><svg class="icon"><use href="#i-close"/></svg></button>
     <div class="frame"></div>
   </dialog>
@@ -84,22 +96,31 @@
   <script>
     (() => {
       const video = document.querySelector(".phone video");
-      const modes = document.querySelectorAll(".modes li");
+      const modes = [...document.querySelectorAll(".modes li")];
       const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
       if (still) { video.removeAttribute("autoplay"); video.pause(); }
       video.addEventListener("timeupdate", () => {
-        const k = Math.min(2, Math.floor(video.currentTime / 5));
-        modes.forEach((m, i) => m.classList.toggle("on", i === k));
+        const at = modes.filter((m) => video.currentTime >= Number(m.dataset.at)).pop();
+        modes.forEach((m) => m.classList.toggle("on", m === at));
       });
+
+      const trailers = {
+        crateport: { id: "KBBKKoopP1o", name: "Crateport", tall: true },
+        "tempo-dash": { id: "CpBeDN_Ez5A", name: "Tempo Dash", tall: false },
+      };
 
       const dialog = document.querySelector(".trailer");
       const frame = dialog.querySelector(".frame");
-      const open = () => {
-        frame.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/CpBeDN_Ez5A?autoplay=1&rel=0&playsinline=1" title="Tempo Dash trailer" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+      const caption = dialog.querySelector(".caption");
+      const open = (t) => {
+        frame.classList.toggle("is-tall", t.tall);
+        caption.textContent = `${t.name} \u00b7 Official trailer`;
+        dialog.setAttribute("aria-label", `${t.name} trailer`);
+        frame.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${t.id}?autoplay=1&rel=0&playsinline=1" title="${t.name} trailer" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
         video.pause();
         dialog.showModal();
       };
-      document.querySelectorAll("[data-trailer]").forEach((b) => b.addEventListener("click", open));
+      document.querySelectorAll("[data-trailer]").forEach((b) => b.addEventListener("click", () => open(trailers[b.dataset.trailer])));
       dialog.querySelector(".close").addEventListener("click", () => dialog.close());
       dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
       dialog.addEventListener("close", () => { frame.innerHTML = ""; if (!still) video.play().catch(() => {}); });
