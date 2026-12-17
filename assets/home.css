@@ -77,7 +77,7 @@ h1 .beat { display: inline-block; width: 0.22em; height: 0.22em; border-radius: 
 
 .crateport { --accent: var(--orange); }
 .tempo { --accent: var(--yellow); }
-.games { display: grid; gap: 12px; margin-top: clamp(24px, 4vh, 48px); width: 100%; max-width: 680px; }
+.games { display: grid; gap: 12px; margin-top: clamp(24px, 4vh, 48px); width: 100%; max-width: 680px; container-type: inline-size; }
 .game {
   display: grid; grid-template-columns: auto 1fr; gap: 6px 18px; align-items: center;
   max-width: 680px; padding: 20px;
@@ -98,6 +98,10 @@ h1 .beat { display: inline-block; width: 0.22em; height: 0.22em; border-radius: 
 .is-compact .store img { height: 48px; }
 .is-compact .btn { min-height: 48px; padding-right: 18px; gap: 8px; }
 .is-compact .btn .disc { width: 34px; height: 34px; }
+@container (max-width: 559px) {
+  .game.is-compact { grid-template-columns: auto 1fr; }
+  .is-compact .actions { grid-column: 1 / -1; grid-row: auto; flex-wrap: wrap; margin-top: 12px; }
+}
 
 .store { display: block; border-radius: 10px; transition: transform 0.3s var(--ease-out), box-shadow 0.3s; }
 .store img { height: 56px; width: auto; }
@@ -209,8 +213,6 @@ footer { border-top: 1px solid var(--line); flex-wrap: wrap; }
   .game { padding: 16px; }
   .game > img { width: 56px; height: 56px; border-radius: 14px; }
   .games { max-width: none; }
-  .game.is-compact { grid-template-columns: auto 1fr; }
-  .is-compact .actions { grid-column: 1 / -1; grid-row: auto; flex-wrap: wrap; margin-top: 12px; }
   .store img { height: 52px; }
   .btn, .soon { min-height: 52px; }
   footer { align-items: flex-start; }

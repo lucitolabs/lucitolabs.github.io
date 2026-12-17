@@ -33,7 +33,7 @@ Extended 2026-12-17: second game (Crateport) leads as the newest release, headli
 - Store: official "Get it on Google Play" badge, unmodified (padding cropped only), 56px tall; App Store shown as a text chip until the iOS release
 - Buttons: pill, 48px min height; ghost variant with a 1px line border
 - Icons: Simple Icons (CC0) for YouTube, TikTok, Instagram; play, mail and close are drawn inline (24 grid, 2px stroke)
-- Game cards: featured card (72px icon, badge 56px, trailer, App Store chip); compact card (56px icon, badge 48px, "Trailer"), one row on desktop, stacked under 600px
+- Game cards: featured card (72px icon, badge 56px, trailer, App Store chip); compact card (56px icon, badge 48px, "Trailer"), one row when the card list is at least 560px wide (container query), stacked below
 - Trailer: `<dialog>` full page, youtube-nocookie iframe created on open and removed on close; 16:9 frame, or 9:16 (`.is-tall`) for a vertical trailer such as Crateport's Short
 
 ## Devices
