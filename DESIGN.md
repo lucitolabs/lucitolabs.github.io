@@ -30,10 +30,10 @@ Extended 2026-12-17: second game (Crateport) leads as the newest release, headli
 - JetBrains Mono (OFL), 400: uppercase captions and labels, 12px, letter-spacing .08em
 
 ## Components
-- Store: official "Get it on Google Play" badge, unmodified (padding cropped only), 56px tall; App Store shown as a text chip until the iOS release
+- Store: official "Get it on Google Play" badge, unmodified (padding cropped only), 56px tall; App Store is a ghost button with the phone icon
 - Buttons: pill, 48px min height; ghost variant with a 1px line border
 - Icons: Simple Icons (CC0) for YouTube, TikTok, Instagram; play, mail and close are drawn inline (24 grid, 2px stroke)
-- Game cards: featured card (72px icon, badge 56px, trailer, App Store chip); compact card (56px icon, badge 48px, "Trailer"), one row when the card list is at least 560px wide (container query), stacked below
+- Game cards: featured card (72px icon, badge 56px, trailer, App Store button); compact card (56px icon, badge 48px, "Trailer"), one row when the card list is at least 560px wide (container query), stacked below
 - Trailer: `<dialog>` full page, youtube-nocookie iframe created on open and removed on close; 16:9 frame, or 9:16 (`.is-tall`) for a vertical trailer such as Crateport's Short
 
 ## Devices

@@ -121,9 +121,6 @@ h1 .beat { display: inline-block; width: 0.22em; height: 0.22em; border-radius: 
 .btn:hover .disc { transform: scale(1.08); }
 .btn:active { transform: scale(0.97); }
 
-.soon { display: inline-flex; align-items: center; gap: 8px; min-height: 56px; padding: 0 16px; border-radius: 999px; border: 1px dashed var(--line); color: var(--muted); font-size: 14px; }
-.soon .icon { width: 16px; height: 16px; }
-
 /* Phone */
 figure { margin: 0; justify-self: center; position: relative; }
 .phone { width: min(330px, 28vw); aspect-ratio: 9 / 16; border-radius: 42px; padding: 10px; background: linear-gradient(160deg, #2a2f4a, #121527); box-shadow: 0 40px 120px rgba(108, 92, 231, 0.35), inset 0 0 0 1px rgba(255, 255, 255, 0.08); }
@@ -214,7 +211,7 @@ footer { border-top: 1px solid var(--line); flex-wrap: wrap; }
   .game > img { width: 56px; height: 56px; border-radius: 14px; }
   .games { max-width: none; }
   .store img { height: 52px; }
-  .btn, .soon { min-height: 52px; }
+  .btn { min-height: 52px; }
   footer { align-items: flex-start; }
   .trailer .frame { width: 100vw; border-radius: 0; }
   .trailer .frame.is-tall { width: min(100vw, calc((100dvh - 96px) * 9 / 16)); }
