@@ -2,21 +2,53 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Crateport</title>
-  <meta name="description" content="Crateport by Lucito Labs, free on Google Play.">
-  <link rel="canonical" href="https://play.google.com/store/apps/details?id=com.lucito.crateport">
-  <meta http-equiv="refresh" content="0; url=https://play.google.com/store/apps/details?id=com.lucito.crateport">
+  <meta name="description" content="Crateport by Lucito Labs, a calm cargo puzzle. Free on the App Store and Google Play.">
+  <link rel="canonical" href="https://lucitolabs.com/crateport/">
+  <meta name="theme-color" content="#0a0d1a">
   <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../style.css">
+  <style>
+    @font-face { font-family: "Sora"; src: url("../assets/fonts/sora.ttf") format("truetype"); font-weight: 100 800; font-display: swap; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; padding: 28px 20px calc(24px + env(safe-area-inset-bottom)); background: #0a0d1a radial-gradient(closest-side, rgba(108, 92, 231, .42), rgba(108, 92, 231, 0)) 50% 30% / 130vmax 90vmax no-repeat; color: #e8e6f5; font: 400 16px/1.5 "Sora", system-ui, sans-serif; text-align: center; }
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible { outline: 2px solid #a29bfe; outline-offset: 4px; border-radius: 12px; }
+    img, video { display: block; }
+    .game { display: flex; align-items: center; gap: 14px; text-align: left; }
+    .game img { width: 64px; height: 64px; border-radius: 16px; }
+    h1 { margin: 0; font-size: 26px; line-height: 1.15; letter-spacing: -.04em; }
+    p { margin: 2px 0 0; color: #a9a6c4; font-size: 15px; }
+    video { width: min(52vw, 230px, 40dvh * 9 / 16 * 1.15); aspect-ratio: 9 / 16; object-fit: cover; border-radius: 26px; border: 6px solid #1c2036; background: #000; }
+    .stores { width: min(100%, 340px); display: grid; gap: 12px; }
+    .stores a { min-height: 58px; display: grid; place-items: center; border-radius: 999px; background: #f2834f; color: #07080c; font-weight: 700; font-size: 18px; transition: transform .2s; }
+    .stores a:active { transform: scale(.97); }
+    footer { color: #8b88a8; font-size: 13px; }
+    footer a { text-decoration: underline; }
+  </style>
 </head>
 <body>
-  <main>
-    <p><a href="../">Lucito Labs</a></p>
-    <h1>Crateport</h1>
-    <p><a href="https://play.google.com/store/apps/details?id=com.lucito.crateport">Get it on Google Play</a></p>
-    <p class="muted"><a href="privacy.html">Privacy policy</a></p>
-  </main>
+  <div class="game"><img src="../assets/media/crateport-icon.png" alt="" width="64" height="64"><div><h1>Crateport</h1><p data-tr="Kasaları doğru sırayla gemilere yolla.">Send the crates to their ships in the right order.</p></div></div>
+  <video src="../assets/media/crateport-reel.mp4" poster="../assets/media/crateport-reel-poster.jpg" autoplay muted loop playsinline aria-label="Crateport gameplay"></video>
+  <nav class="stores">
+    <a id="apple" href="https://apps.apple.com/app/id6849356706" data-tr="App Store'dan indir">Get it on the App Store</a>
+    <a id="play" href="https://play.google.com/store/apps/details?id=com.lucito.crateport" data-tr="Google Play'den indir">Get it on Google Play</a>
+  </nav>
+  <footer><a href="privacy.html" data-tr="Gizlilik">Privacy</a> &middot; <a href="../">Lucito Labs</a></footer>
+  <script>
+    if (/^tr/i.test(navigator.language)) {
+      document.documentElement.lang = "tr";
+      document.querySelectorAll("[data-tr]").forEach((e) => { e.textContent = e.dataset.tr; });
+    }
+    // An ad's ?v= names its video; Google Play hands it to the game's first launch as the install referrer.
+    const ad = new URLSearchParams(location.search).get("v");
+    const play = document.getElementById("play"), apple = document.getElementById("apple");
+    if (/^[a-z0-9_]{1,24}$/.test(ad || "")) play.href += "&referrer=" + encodeURIComponent("utm_source=instagram&utm_medium=reels&utm_campaign=" + ad);
+    // A phone goes straight to its store; the page stays for a computer, or when the store does not open by itself.
+    const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+    const store = ios ? apple : /Android/.test(navigator.userAgent) ? play : null;
+    if (store) location.replace(store.href);
+  </script>
 </body>
 </html>
